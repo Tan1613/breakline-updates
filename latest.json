@@ -1,8 +1,8 @@
 {
   "schema": "breakline-online-v1",
-  "version": "R1.38B",
-  "bytes": 49415712,
-  "sha256": "8752e8820c79cbfc2df32777d70b61dfd11b62f375f74aa8cf0cc64ba05298d0",
+  "version": "R1.39A",
+  "bytes": 49421828,
+  "sha256": "c4ddd6e7e9b5069a5ed1c42a361d54806fbbad1efe25b0feb72835de6a009a83",
   "patches": [
     {
       "from": "R1.17.2D",
@@ -691,6 +691,14 @@
       "toSha": "8752e8820c79cbfc2df32777d70b61dfd11b62f375f74aa8cf0cc64ba05298d0",
       "sha256": "40ca9f2926873eea2b08f0f6d219190b3fe8df5232378dc307ce1f46c8171944",
       "path": "patches/R1.38A-to-R1.38B.json"
+    },
+    {
+      "from": "R1.38B",
+      "to": "R1.39A",
+      "fromSha": "8752e8820c79cbfc2df32777d70b61dfd11b62f375f74aa8cf0cc64ba05298d0",
+      "toSha": "c4ddd6e7e9b5069a5ed1c42a361d54806fbbad1efe25b0feb72835de6a009a83",
+      "sha256": "7c3d1ee57d149e3cf9c4464191415aee6090e21d80710a198ed361188d3f47f0",
+      "path": "patches/R1.38B-to-R1.39A.json"
     }
   ]
 }
